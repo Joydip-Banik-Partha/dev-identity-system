@@ -1,0 +1,27 @@
+Target Role:
+Cybersecurity-focused Frontend Engineer
+
+Primary Focus:
+Building secure, high-performance, user-focused web systems
+
+Secondary Focus:
+Cloud-ready thinking, clean architecture, real-world problem solving
+
+Target Companies:
+Google
+Microsoft
+Amazon
+
+Core Statement:
+This project represents my developer identity—how I design, build, secure,
+and continuously improve production-ready systems.
+
+This project IS:
+- A long-term developer identity system
+- A proof of engineering thinking
+- A portfolio built like real software
+
+This project is NOT:
+- A template portfolio
+- A UI-only website
+- A rushed demo project
